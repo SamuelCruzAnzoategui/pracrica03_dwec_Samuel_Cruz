@@ -1,0 +1,17 @@
+.mover {
+    width: 100px;
+    height: 100px;
+    background-image: url(centro.png);
+    background-size: cover;
+    background-position: center;
+    position: absolute;
+    left: 45%;
+    top: 40%;
+    transition: all 0.5s linear;
+}
+
+body {
+    transition: all 0.5s linear;
+    background-image: url(bosque.jpg);
+    background-size: cover;
+}

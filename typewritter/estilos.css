@@ -1,0 +1,56 @@
+body {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+.div1 {
+    position: relative;
+    width: 500px;
+    aspect-ratio: 1/1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid black;
+    border-radius: 50px;
+    box-shadow: 5px 5px grey;
+    font-size: 25px;
+}
+
+.instrucciones {
+    position: absolute;
+    top: 10px;
+    font-size: 30px;
+}
+
+.folio {
+    position: absolute;
+    width: 300px;
+    aspect-ratio: 1/1;
+    border: 1px solid black;
+    border-radius: 20px;
+    box-shadow: 5px 5px grey;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.borrar {
+    position: absolute;
+    width: 100px;
+    height: 50px;
+    border: 1px solid black;
+    border-radius: 20px;
+    box-shadow: 5px 5px grey;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    bottom: 30px;
+    font-size: 15px;
+    cursor: pointer;
+}

@@ -1,0 +1,76 @@
+body {
+    background-image: url(Imagenes/fondo.jpg);
+    background-size: 700px;
+    background-position: center;
+    background-position-y: 70px;
+    background-repeat: no-repeat;
+    background-color: black;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.pacman {
+    width: 50px;
+    aspect-ratio: 1/1;
+    background-image: url(Imagenes/Pacman.png);
+    background-size: cover;
+    left: 35%;
+    top: 42%;
+    position: absolute;
+    transition: all 0.5s linear;
+}
+
+.azul {
+    width: 50px;
+    aspect-ratio: 1/1;
+    background-image: url(Imagenes/azul.png);
+    background-size: cover;
+    left: 61%;
+    top: 20%;
+    position: absolute;
+    transition: all 0.5s linear;
+}
+
+.rojo {
+    width: 50px;
+    aspect-ratio: 1/1;
+    background-image: url(Imagenes/rojo.png);
+    background-size: cover;
+    left: 35%;
+    top: 20%;
+    position: absolute;
+    transition: all 0.5s linear;
+}
+
+.rosa {
+    width: 50px;
+    aspect-ratio: 1/1;
+    background-image: url(Imagenes/rosa.png);
+    background-size: cover;
+    left: 35%;
+    top: 65%;
+    position: absolute;
+    transition: all 0.5s linear;
+}
+
+.amarillo {
+    width: 50px;
+    aspect-ratio: 1/1;
+    background-image: url(Imagenes/amarillo.png);
+    background-size: cover;
+    left: 61%;
+    top: 65%;
+    position: absolute;
+    transition: all 0.5s linear;
+}
+
+p {
+    background-color: lightgray;
+    border: 1px solid black;
+    padding: 2px;
+    top: 90%;
+    position: absolute;
+    cursor: pointer;
+}
